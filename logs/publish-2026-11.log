@@ -253,3 +253,12 @@
 [2026-11-28 00:41:11 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
 [2026-11-28 03:32:35 AR] Faltan 15:27:24.428901 para las 19:00: demasiado temprano.
 [2026-11-28 03:32:35 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-11-28 19:01:34 AR] Historia 19 «La ola de melaza» (planeada 2026-11-28, intento 1).
+[2026-11-28 19:01:35 AR]   video OK: h264 1080x1920 21.4s 15.9 MB
+[2026-11-28 19:01:35 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-19.mp4
+[2026-11-28 19:01:38 AR]   contenedor creado: 18132305314884770
+[2026-11-28 19:03:02 AR] Historia 19 publicada (media_publish): media 18161954035465727
+[2026-11-28 19:03:05 AR]   comentario publicado (18342157717273576). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-11-28 19:03:06 AR]   TikTok: token renovado (guardado cifrado).
+[2026-11-28 19:03:06 AR] TikTok: mando la historia 19 como borrador.
+[2026-11-28 19:03:43 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
