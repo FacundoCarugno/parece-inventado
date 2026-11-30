@@ -500,6 +500,26 @@
       "pin_status": "not_supported_by_api",
       "attempts": 0,
       "errors": []
+    },
+    {
+      "day": 22,
+      "date": "2026-12-01",
+      "title": "El verano que Londres apestó",
+      "video": "videos/historia-22.mp4",
+      "caption": "Historia 22 · El verano que Londres apestó\n\nEn 1858 Londres olía tan mal que el Parlamento pensó en irse… y ese olor cambió la ciudad para siempre 🤢\n\nEn 1858, Londres olía tan mal que el Parlamento pensó en mudarse. El río Támesis era una cloaca, y con el calor el olor entraba por las ventanas. Colgaron cortinas empapadas en cal. No sirvió. ¿El giro? En pocas semanas aprobaron una ley, y nacieron las cloacas que Londres todavía usa.\n\nEl «Gran Hedor» fue en el verano de 1858: el Támesis recibía las aguas negras de la ciudad y el calor empeoró el olor. Se llegó a hablar de llevar las sesiones a Oxford o St Albans, aunque nunca se hizo. La red de cloacas de Joseph Bazalgette se construyó entre 1859 y 1875 y gran parte sigue funcionando.\n\n📚 Fuente: London Museum, «A very smelly summer in the city: the Great Stink of 1858» y «How Bazalgette built London's first super-sewer»; Institution of Civil Engineers, «London sewer system»\nContenido educativo y de entretenimiento basado en las fuentes citadas.\n\n🎵 Música: \"Mischief Maker\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · http://creativecommons.org/licenses/by/4.0/\n\n¿La conocías? Contalo en los comentarios 👇 Mañana a las 19 h, otra historia real.\n\n#historia #curiosidades #historiasreales #datoscuriosos #sabiasque #pareceinventado #londres #historiareal",
+      "first_comment": "Dato extra: el ingeniero Joseph Bazalgette hizo los caños del doble del tamaño que calculaba necesitar, pensando en que la ciudad iba a crecer… y por eso todavía sirven. ¿Vos aguantarías un verano así? 🤢",
+      "source": "London Museum, «A very smelly summer in the city: the Great Stink of 1858» y «How Bazalgette built London's first super-sewer»; Institution of Civil Engineers, «London sewer system»",
+      "generation_status": "ready",
+      "generated_from": "22 - El verano que Londres apestó (4330).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": 3
