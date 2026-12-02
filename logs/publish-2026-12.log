@@ -17,3 +17,13 @@
 [2026-12-02 13:41:31 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
 [2026-12-02 14:11:31 AR] Faltan 4:48:28.059891 para las 19:00: demasiado temprano.
 [2026-12-02 14:11:32 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-02 17:21:39 AR] Espero 5900 s hasta las 19:00.
+[2026-12-02 19:00:00 AR] Historia 23 «El barco que se hundió al zarpar» (planeada 2026-12-02, intento 1).
+[2026-12-02 19:00:00 AR]   video OK: h264 1080x1920 22.6s 17.8 MB
+[2026-12-02 19:00:00 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-23.mp4
+[2026-12-02 19:00:05 AR]   contenedor creado: 18132703249884770
+[2026-12-02 19:01:28 AR] Historia 23 publicada (media_publish): media 17973358751965429
+[2026-12-02 19:01:30 AR]   comentario publicado (18134733913838330). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-02 19:01:31 AR]   TikTok: token renovado (guardado cifrado).
+[2026-12-02 19:01:31 AR] TikTok: mando la historia 23 como borrador.
+[2026-12-02 19:02:06 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
