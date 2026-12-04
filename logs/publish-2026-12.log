@@ -45,3 +45,12 @@
 [2026-12-04 07:53:57 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
 [2026-12-04 10:20:33 AR] Faltan 8:39:26.339493 para las 19:00: demasiado temprano.
 [2026-12-04 10:20:33 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-04 19:02:23 AR] Historia 25 «La ley que quiso cambiar pi» (planeada 2026-12-04, intento 1).
+[2026-12-04 19:02:23 AR]   video OK: h264 1080x1920 20.0s 14.5 MB
+[2026-12-04 19:02:24 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-25.mp4
+[2026-12-04 19:02:26 AR]   contenedor creado: 18132894697884770
+[2026-12-04 19:03:07 AR] Historia 25 publicada (media_publish): media 18514378426103534
+[2026-12-04 19:03:08 AR]   comentario publicado (17948560986367205). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-04 19:03:09 AR]   TikTok: token renovado (guardado cifrado).
+[2026-12-04 19:03:09 AR] TikTok: mando la historia 25 como borrador.
+[2026-12-04 19:03:34 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
