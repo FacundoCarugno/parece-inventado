@@ -60,3 +60,12 @@
 [2026-12-05 00:16:06 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
 [2026-12-05 03:18:46 AR] Faltan 15:41:13.056015 para las 19:00: demasiado temprano.
 [2026-12-05 03:18:47 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-05 19:01:57 AR] Historia 26 «El café que aseguraba barcos» (planeada 2026-12-05, intento 1).
+[2026-12-05 19:01:57 AR]   video OK: h264 1080x1920 20.1s 14.2 MB
+[2026-12-05 19:01:58 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-26.mp4
+[2026-12-05 19:02:00 AR]   contenedor creado: 18132983437884770
+[2026-12-05 19:03:01 AR] Historia 26 publicada (media_publish): media 18444090319195112
+[2026-12-05 19:03:04 AR]   comentario publicado (18002302238829377). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-05 19:03:05 AR]   TikTok: token renovado (guardado cifrado).
+[2026-12-05 19:03:05 AR] TikTok: mando la historia 26 como borrador.
+[2026-12-05 19:03:31 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
