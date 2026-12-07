@@ -81,3 +81,8 @@
 [2026-12-06 19:02:34 AR] ERROR: Meta respondió 400 en POST 17841426543094569/media: {"error":{"message":"User access is restricted","code":25,"type":"OAuthException","error_subcode":2207050,"is_transient":false,"error_user_msg":"La cuenta de Instagram está restringida.","error_user_title":"El usuario está restringido","fbtrace_id":"ALJImWcrxapfc4rNnYVzX9d"}}
 [2026-12-06 19:02:34 AR]   TikTok: token renovado (guardado cifrado).
 [2026-12-06 19:02:34 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-06 23:25:18 AR] Historia 27 «El impuesto a las ventanas» (planeada 2026-12-06, intento 2).
+[2026-12-06 23:25:19 AR]   video OK: h264 1080x1920 22.2s 11.5 MB
+[2026-12-06 23:25:19 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-27.mp4
+[2026-12-06 23:25:21 AR] ERROR: Meta respondió 400 en POST 17841426543094569/media: {"error":{"message":"User access is restricted","code":25,"type":"OAuthException","error_subcode":2207050,"is_transient":false,"error_user_msg":"La cuenta de Instagram está restringida.","error_user_title":"El usuario está restringido","fbtrace_id":"AS6_cEigoh4EdIE1k1rZMkW"}}
+[2026-12-06 23:25:21 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).

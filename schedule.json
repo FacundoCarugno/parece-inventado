@@ -642,14 +642,18 @@
       "comment_status": "pending",
       "comment_id": null,
       "pin_status": "not_supported_by_api",
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
         {
           "at": "2026-12-06T19:02:34-03:00",
           "error": "Meta respondió 400 en POST 17841426543094569/media: {\"error\":{\"message\":\"User access is restricted\",\"code\":25,\"type\":\"OAuthException\",\"error_subcode\":2207050,\"is_transient\":false,\"error_user_msg\":\"La cuenta de Instagram está restringida.\",\"error_user_title\":\"El usuario está restringido\",\"fbtrace_id\":\"ALJImWcrxapfc4rNnYVzX9d\"}}"
+        },
+        {
+          "at": "2026-12-06T23:25:21-03:00",
+          "error": "Meta respondió 400 en POST 17841426543094569/media: {\"error\":{\"message\":\"User access is restricted\",\"code\":25,\"type\":\"OAuthException\",\"error_subcode\":2207050,\"is_transient\":false,\"error_user_msg\":\"La cuenta de Instagram está restringida.\",\"error_user_title\":\"El usuario está restringido\",\"fbtrace_id\":\"AS6_cEigoh4EdIE1k1rZMkW\"}}"
         }
       ],
-      "last_error": "Meta respondió 400 en POST 17841426543094569/media: {\"error\":{\"message\":\"User access is restricted\",\"code\":25,\"type\":\"OAuthException\",\"error_subcode\":2207050,\"is_transient\":false,\"error_user_msg\":\"La cuenta de Instagram está restringida.\",\"error_user_title\":\"El usuario está restringido\",\"fbtrace_id\":\"ALJImWcrxapfc4rNnYVzX9d\"}}"
+      "last_error": "Meta respondió 400 en POST 17841426543094569/media: {\"error\":{\"message\":\"User access is restricted\",\"code\":25,\"type\":\"OAuthException\",\"error_subcode\":2207050,\"is_transient\":false,\"error_user_msg\":\"La cuenta de Instagram está restringida.\",\"error_user_title\":\"El usuario está restringido\",\"fbtrace_id\":\"AS6_cEigoh4EdIE1k1rZMkW\"}}"
     },
     {
       "day": 28,
