@@ -91,3 +91,5 @@
 [2026-12-06 23:58:32 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-27.mp4
 [2026-12-06 23:58:35 AR] ERROR: Meta respondió 400 en POST 17841426543094569/media: {"error":{"message":"User access is restricted","code":25,"type":"OAuthException","error_subcode":2207050,"is_transient":false,"error_user_msg":"La cuenta de Instagram está restringida.","error_user_title":"El usuario está restringido","fbtrace_id":"AYodrIFdgV4BTzFcgT64Ata"}}
 [2026-12-06 23:58:35 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-07 03:32:04 AR] Faltan 15:27:55.499572 para las 19:00: demasiado temprano.
+[2026-12-07 03:32:04 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
