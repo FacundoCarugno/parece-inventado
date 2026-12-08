@@ -116,3 +116,10 @@
 [2026-12-08 19:03:27 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
 [2026-12-08 19:39:40 AR] Hoy ya se publicó un Reel: no publico otro.
 [2026-12-08 19:39:41 AR] TikTok: hoy ya se mandó un borrador.
+[2026-12-08 19:45:47 AR] Historia 28 «El cartero que construyó un palacio» (planeada 2026-12-07, intento 1).
+[2026-12-08 19:45:47 AR]   video OK: h264 1080x1920 22.8s 20.3 MB
+[2026-12-08 19:45:48 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-28.mp4
+[2026-12-08 19:45:49 AR] Historia 28 publicada (recuperado: ya estaba en la cuenta): media 18657884320039199
+[2026-12-08 19:45:51 AR]   comentario publicado (18658782787056459). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-08 19:45:51 AR] TikTok: mando la historia 28 como borrador.
+[2026-12-08 19:46:32 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
