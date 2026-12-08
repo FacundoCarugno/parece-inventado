@@ -635,14 +635,14 @@
       "source": "The National Archives (Reino Unido), «Window tax» (recursos educativos, Georgian Britain); UK Parliament, «Taxes in the 18th century» (Living Heritage); Lincoln Institute of Land Policy, «The Window Tax»",
       "generation_status": "ready",
       "generated_from": "27 - El impuesto a las ventanas (6686).mp4",
-      "publish_status": "pending",
-      "container_id": null,
-      "media_id": null,
-      "published_at": null,
-      "comment_status": "pending",
-      "comment_id": null,
+      "publish_status": "published",
+      "container_id": "18133268356884770",
+      "media_id": "18131111765301305",
+      "published_at": "2026-12-08T19:02:48-03:00",
+      "comment_status": "posted",
+      "comment_id": "18428806198155844",
       "pin_status": "not_supported_by_api",
-      "attempts": 4,
+      "attempts": 5,
       "errors": [
         {
           "at": "2026-12-06T19:02:34-03:00",
@@ -661,7 +661,10 @@
           "error": "Meta respondió 400 en POST 17841426543094569/media: {\"error\":{\"message\":\"User access is restricted\",\"code\":25,\"type\":\"OAuthException\",\"error_subcode\":2207050,\"is_transient\":false,\"error_user_msg\":\"La cuenta de Instagram está restringida.\",\"error_user_title\":\"El usuario está restringido\",\"fbtrace_id\":\"Az1JKU_w2mJ0s3i6kd1z0HI\"}}"
         }
       ],
-      "last_error": "Meta respondió 400 en POST 17841426543094569/media: {\"error\":{\"message\":\"User access is restricted\",\"code\":25,\"type\":\"OAuthException\",\"error_subcode\":2207050,\"is_transient\":false,\"error_user_msg\":\"La cuenta de Instagram está restringida.\",\"error_user_title\":\"El usuario está restringido\",\"fbtrace_id\":\"Az1JKU_w2mJ0s3i6kd1z0HI\"}}"
+      "tiktok_status": "sent",
+      "tiktok_publish_id": "v_inbox_file~v2.7717057072629549064",
+      "tiktok_sent_at": "2026-12-08T19:03:27-03:00",
+      "aviso_enviado": true
     },
     {
       "day": 28,
