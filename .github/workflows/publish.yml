@@ -52,7 +52,7 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_KEY: ${{ secrets.TIKTOK_KEY }}
-        run: python tiktok.py
+        run: if [ "${{ inputs.force }}" = "true" ]; then python tiktok.py --force; else python tiktok.py; fi
       - name: Mandar por mail la descripción y el comentario
         if: always() && inputs.dry_run != true
         env:
