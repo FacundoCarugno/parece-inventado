@@ -313,7 +313,8 @@ def ejecutar(argv=None):
         log("No queda nada por publicar en el calendario.")
         return 0
     if not a.force:
-        if any(x.get("published_at") and fecha_de(x["published_at"]) == hoy for x in dias):
+        # las publicaciones lanzadas a mano con --force (para ponerse al día) no cuentan como «la de hoy»
+        if any(x.get("published_at") and not x.get("forzada") and fecha_de(x["published_at"]) == hoy for x in dias):
             log("Hoy ya se publicó un Reel: no publico otro.")
             return 0
         if datetime.fromisoformat(d["date"]).date() > hoy:
@@ -347,6 +348,8 @@ def ejecutar(argv=None):
     if a.dry_run:
         log("Dry-run: todo listo para publicar; no se publicó nada.")
         return 0
+    if a.force:
+        d["forzada"] = True
     publicar_dia(cal, d)
     return 0
 

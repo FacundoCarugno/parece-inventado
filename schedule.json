@@ -713,7 +713,8 @@
       "tiktok_sent_at": "2026-12-08T20:00:00-03:00",
       "tiktok_puesta_al_dia": true,
       "aviso_enviado": true,
-      "subida_a_mano": "Subida a mano a TikTok el 8/12; en Instagram no aparece: la publica el sistema (si ya estuviera, la reconoce y no la duplica)"
+      "subida_a_mano": "Subida a mano a TikTok el 8/12; en Instagram no aparece: la publica el sistema (si ya estuviera, la reconoce y no la duplica)",
+      "forzada": true
     },
     {
       "day": 30,
