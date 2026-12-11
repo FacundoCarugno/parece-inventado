@@ -166,3 +166,12 @@
 [2026-12-11 08:19:04 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
 [2026-12-11 10:54:15 AR] Faltan 8:05:44.684898 para las 19:00: demasiado temprano.
 [2026-12-11 10:54:15 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-11 19:01:46 AR] Historia 32 «La guerra que duró cuarenta minutos» (planeada 2026-12-11, intento 1).
+[2026-12-11 19:01:46 AR]   video OK: h264 1080x1920 20.8s 18.1 MB
+[2026-12-11 19:01:47 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-32.mp4
+[2026-12-11 19:01:48 AR]   contenedor creado: 18133578163884770
+[2026-12-11 19:02:58 AR] Historia 32 publicada (media_publish): media 17958678681320463
+[2026-12-11 19:02:59 AR]   comentario publicado (18138324994708374). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-11 19:03:00 AR]   TikTok: token renovado (guardado cifrado).
+[2026-12-11 19:03:00 AR] TikTok: mando la historia 32 como borrador.
+[2026-12-11 19:03:24 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
