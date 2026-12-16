@@ -229,3 +229,12 @@
 [2026-12-16 06:41:34 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
 [2026-12-16 08:10:03 AR] Faltan 10:49:56.446244 para las 19:00: demasiado temprano.
 [2026-12-16 08:10:03 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-16 19:02:27 AR] Historia 35 «La guerra de la oreja» (planeada 2026-12-14, intento 1).
+[2026-12-16 19:02:27 AR]   video OK: h264 1080x1920 21.8s 16.0 MB
+[2026-12-16 19:02:28 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-35.mp4
+[2026-12-16 19:02:30 AR]   contenedor creado: 18134090467884770
+[2026-12-16 19:04:16 AR] Historia 35 publicada (media_publish): media 17983679501917453
+[2026-12-16 19:04:19 AR]   comentario publicado (17944394166403602). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-16 19:04:20 AR]   TikTok: token renovado (guardado cifrado).
+[2026-12-16 19:04:20 AR] TikTok: mando la historia 35 como borrador.
+[2026-12-16 19:04:55 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
