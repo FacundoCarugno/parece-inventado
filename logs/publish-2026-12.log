@@ -244,3 +244,12 @@
 [2026-12-16 23:00:59 AR] TikTok: hoy ya se mandó un borrador.
 [2026-12-17 01:51:21 AR] Faltan 17:08:38.126205 para las 19:00: demasiado temprano.
 [2026-12-17 01:51:22 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-17 19:02:11 AR] Historia 36 «La epidemia de baile» (planeada 2026-12-15, intento 1).
+[2026-12-17 19:02:12 AR]   video OK: h264 1080x1920 18.9s 16.3 MB
+[2026-12-17 19:02:12 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-36.mp4
+[2026-12-17 19:02:15 AR]   contenedor creado: 18134183260884770
+[2026-12-17 19:02:55 AR] Historia 36 publicada (media_publish): media 18139995508754490
+[2026-12-17 19:03:00 AR]   comentario publicado (18104887937404288). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-17 19:03:01 AR]   TikTok: token renovado (guardado cifrado).
+[2026-12-17 19:03:01 AR] TikTok: mando la historia 36 como borrador.
+[2026-12-17 19:03:28 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
