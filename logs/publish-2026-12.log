@@ -259,3 +259,12 @@
 [2026-12-17 22:08:52 AR] TikTok: hoy ya se mandó un borrador.
 [2026-12-18 01:09:15 AR] Faltan 17:50:44.706183 para las 19:00: demasiado temprano.
 [2026-12-18 01:09:15 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-18 19:02:31 AR] Historia 37 «Las cartas que viajaron en misil» (planeada 2026-12-16, intento 1).
+[2026-12-18 19:02:32 AR]   video OK: h264 1080x1920 20.6s 13.2 MB
+[2026-12-18 19:02:32 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-37.mp4
+[2026-12-18 19:02:34 AR]   contenedor creado: 18134273260884770
+[2026-12-18 19:03:16 AR] Historia 37 publicada (media_publish): media 17916960447592876
+[2026-12-18 19:03:17 AR]   comentario publicado (17964321939307832). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-18 19:03:18 AR]   TikTok: token renovado (guardado cifrado).
+[2026-12-18 19:03:18 AR] TikTok: mando la historia 37 como borrador.
+[2026-12-18 19:03:42 AR]   TikTok: borrador enviado (SEND_TO_USER_INBOX). Falta publicarlo desde la app con la descripción de hoy.html.
