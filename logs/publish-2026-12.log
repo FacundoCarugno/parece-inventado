@@ -304,3 +304,10 @@
 [2026-12-20 21:53:04 AR] TikTok: hoy ya se mandó un borrador.
 [2026-12-21 01:14:29 AR] Faltan 17:45:30.267778 para las 19:00: demasiado temprano.
 [2026-12-21 01:14:29 AR] TikTok: no hay nada nuevo para mandar (primero se publica en Instagram).
+[2026-12-21 19:02:33 AR] Historia 40 «El ataúd que se robaron» (planeada 2026-12-19, intento 1).
+[2026-12-21 19:02:33 AR]   video OK: h264 1080x1920 19.6s 14.5 MB
+[2026-12-21 19:02:33 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-40.mp4
+[2026-12-21 19:02:35 AR]   contenedor creado: 18134559592884770
+[2026-12-21 19:03:15 AR] Historia 40 publicada (media_publish): media 18169880317430718
+[2026-12-21 19:03:16 AR]   comentario publicado (17921709252590410). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-21 19:03:16 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
