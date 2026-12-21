@@ -974,7 +974,8 @@
       "comment_id": null,
       "pin_status": "not_supported_by_api",
       "attempts": 0,
-      "errors": []
+      "errors": [],
+      "tiktok_programado": true
     },
     {
       "day": 41,
@@ -994,7 +995,8 @@
       "comment_id": null,
       "pin_status": "not_supported_by_api",
       "attempts": 0,
-      "errors": []
+      "errors": [],
+      "tiktok_programado": true
     },
     {
       "day": 42,
@@ -1014,7 +1016,8 @@
       "comment_id": null,
       "pin_status": "not_supported_by_api",
       "attempts": 0,
-      "errors": []
+      "errors": [],
+      "tiktok_programado": true
     },
     {
       "day": 43,
@@ -1034,8 +1037,9 @@
       "comment_id": null,
       "pin_status": "not_supported_by_api",
       "attempts": 0,
-      "errors": []
+      "errors": [],
+      "tiktok_programado": true
     }
   ],
-  "tiktok_desde": 3
+  "tiktok_desde": null
 }

@@ -21,7 +21,13 @@ def main():
     tiktok = {
         "sent": "📱 **TikTok:** ya te llegó el borrador. Abrí TikTok → Bandeja de entrada → Notificaciones del sistema → editá el video, pegá la descripción y publicá.",
         "failed": "⚠️ **TikTok:** el borrador no se pudo mandar. Subí el video a mano con la descripción de abajo.",
-    }.get(d.get("tiktok_status"), "")
+    }.get(d.get("tiktok_status"))
+    if tiktok is None:
+        tiktok = (
+            "📱 **TikTok:** el video sale solo a las 19 h, ya está programado. Abrilo, pegá el comentario de abajo y tocá **Fijar**."
+            if d.get("tiktok_programado")
+            else "⏰ **TikTok:** este video no figura como programado. Pedile a Claude que lo programe."
+        )
     cuerpo = f"""Ya salió **{titulo}** en Instagram (19 h).
 
 📌 **Instagram:** abrí el Reel, mantené apretado tu comentario y tocá **Fijar**.

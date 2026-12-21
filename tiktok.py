@@ -156,7 +156,7 @@ def ejecutar(argv=None):
             print(f"{d['day']:>4} {d['date']}  Instagram: {d.get('publish_status', '?'):10}  TikTok: {d.get('tiktok_status', '-')}")
         return 0
     if not desde:
-        publish.log("TikTok todavía no está conectado (falta tiktok_desde en schedule.json): no hago nada.")
+        publish.log("TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.")
         return 0
     t = descifrar()
     if a.check:  # no renueva: la renovación solo la hace la publicación, que guarda el token nuevo
