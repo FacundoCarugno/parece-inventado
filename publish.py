@@ -183,7 +183,7 @@ def probar_url(url):
 
 # ---------------------------------------------------------------- publicación
 def marcador(d):
-    return d["caption"].split("\n", 1)[0].strip()  # «Historia N · Título»: identifica el Reel en la cuenta
+    return d["caption"].split("\n", 1)[0].strip()  # primera línea del caption (el gancho, único por historia): identifica el Reel en la cuenta
 
 
 def buscar_publicado(uid, d):

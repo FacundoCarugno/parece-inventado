@@ -17,7 +17,7 @@ def main():
     if d is None:
         print("No hay aviso para mandar.")
         return 0
-    titulo = d["caption"].split("\n", 1)[0]
+    titulo = f"Historia {d['day']} · {d['title']}"
     tiktok = {
         "sent": "📱 **TikTok:** ya te llegó el borrador. Abrí TikTok → Bandeja de entrada → Notificaciones del sistema → editá el video, pegá la descripción y publicá.",
         "failed": "⚠️ **TikTok:** el borrador no se pudo mandar. Subí el video a mano con la descripción de abajo.",

@@ -185,13 +185,17 @@ class TestVideosReales(unittest.TestCase):
     def test_calendario_real(self):
         cal = json.loads((RAIZ / "schedule.json").read_text(encoding="utf-8"))
         vistos = set()
+        primeras = set()
         for d in cal["days"]:
             with self.subTest(dia=d["day"]):
                 self.assertNotIn(d["day"], vistos)
                 vistos.add(d["day"])
                 self.assertLess(len(d["caption"]), 2200)
                 self.assertLessEqual(d["caption"].count("#"), 30)
-                self.assertTrue(d["caption"].startswith(f"Historia {d['day']} · "))
+                primera = d["caption"].split("\n", 1)[0].strip()
+                self.assertTrue(primera)
+                self.assertNotIn(primera, primeras)  # publish.py reconoce cada Reel por esta línea
+                primeras.add(primera)
                 if d.get("generation_status") == "ready":
                     publish.probar_video(RAIZ / d["video"])
 
