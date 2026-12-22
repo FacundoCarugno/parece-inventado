@@ -1044,6 +1044,26 @@
       "errors": [],
       "tiktok_programado": true,
       "tiktok_fecha": "2026-12-24"
+    },
+    {
+      "day": 44,
+      "date": "2026-12-23",
+      "title": "La Navidad que daba multa",
+      "video": "videos/historia-44.mp4",
+      "caption": "En Boston, festejar la Navidad te costaba una multa… por ley 🎄💸\n\n#fyp #aprendeentiktok #curiosidadesanimadas",
+      "first_comment": "Dato extra: la ley se derogó en 1681, y no porque cambiaran de idea, sino por presión del gobierno de Londres. ¿Qué comida de tu mesa navideña pagaría la multa más cara? 🎄\n\n🎵 Música: «Marty Gots a Plan», Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+      "source": "Ley del 11 de mayo de 1659, «Records of the Governor and Company of the Massachusetts Bay», vol. 4, parte 1 (ed. N. B. Shurtleff, 1854); Mass Humanities, «Christmas Celebration Outlawed» (Mass Moments)",
+      "generation_status": "ready",
+      "generated_from": "44 - La Navidad que daba multa (8612).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": null
