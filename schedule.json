@@ -1086,7 +1086,9 @@
       "comment_id": null,
       "pin_status": "not_supported_by_api",
       "attempts": 0,
-      "errors": []
+      "errors": [],
+      "tiktok_programado": true,
+      "tiktok_fecha": "2026-12-26"
     }
   ],
   "tiktok_desde": null
