@@ -1067,6 +1067,26 @@
       "errors": [],
       "tiktok_programado": true,
       "tiktok_fecha": "2026-12-25"
+    },
+    {
+      "day": 45,
+      "date": "2026-12-24",
+      "title": "La cabra que termina en llamas",
+      "video": "videos/historia-45.mp4",
+      "caption": "En Suecia arman una cabra gigante de paja cada Navidad… y muchas veces termina en llamas 🐐🔥\n\n#fyp #aprendeentiktok #curiosidadesanimadas",
+      "first_comment": "Dato extra: en 2021 la quemaron otra vez, y al culpable lo condenaron a seis meses de prisión y a pagar más de 100.000 coronas suecas. ¿Vos cómo la protegerías? 🐐\n\n🎵 Música: «Mischief Maker», Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+      "source": "Visit Gävle (oficina oficial de turismo de la ciudad), «The fate of the Gävle Goat», cronología año por año desde 1966; The Local Sweden, «Sweden's Gävle goat is Christmas dinner for peckish birds» (14/12/2023)",
+      "generation_status": "ready",
+      "generated_from": "45 - La cabra que termina en llamas (45).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": null
