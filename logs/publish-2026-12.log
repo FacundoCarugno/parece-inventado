@@ -330,3 +330,10 @@
 [2026-12-22 22:55:53 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
 [2026-12-23 01:58:17 AR] Faltan 17:01:42.785215 para las 19:00: demasiado temprano.
 [2026-12-23 01:58:17 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
+[2026-12-23 19:02:39 AR] Historia 42 «El papa que juzgaron muerto» (planeada 2026-12-21, intento 1).
+[2026-12-23 19:02:39 AR]   video OK: h264 1080x1920 21.6s 17.9 MB
+[2026-12-23 19:02:40 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-42.mp4
+[2026-12-23 19:02:41 AR]   contenedor creado: 18134749810884770
+[2026-12-23 19:03:52 AR] Historia 42 publicada (media_publish): media 17928167763221844
+[2026-12-23 19:03:53 AR]   comentario publicado (17974084890207122). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-23 19:03:53 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
