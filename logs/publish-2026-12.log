@@ -356,3 +356,10 @@
 [2026-12-24 23:04:00 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
 [2026-12-25 01:51:40 AR] Faltan 17:08:19.839206 para las 19:00: demasiado temprano.
 [2026-12-25 01:51:40 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
+[2026-12-25 19:02:58 AR] Historia 44 «La Navidad que daba multa» (planeada 2026-12-23, intento 1).
+[2026-12-25 19:02:58 AR]   video OK: h264 1080x1920 22.0s 16.9 MB
+[2026-12-25 19:02:59 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-44.mp4
+[2026-12-25 19:03:01 AR]   contenedor creado: 18134970559884770
+[2026-12-25 19:03:41 AR] Historia 44 publicada (media_publish): media 18122018213626729
+[2026-12-25 19:03:42 AR]   comentario publicado (18123243271796219). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-25 19:03:42 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
