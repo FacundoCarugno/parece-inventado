@@ -1111,6 +1111,26 @@
       "pin_status": "not_supported_by_api",
       "attempts": 0,
       "errors": []
+    },
+    {
+      "day": 47,
+      "date": "2026-12-26",
+      "title": "La cosecha de espaguetis",
+      "video": "videos/historia-47.mp4",
+      "caption": "La televisión británica mostró espaguetis creciendo en los árboles… y cientos llamaron para plantar el suyo 🍝🌳\n\n#fyp #aprendeentiktok #curiosidadesanimadas",
+      "first_comment": "Dato extra: antes de filmar, probaron colgando fideos en los árboles de un parque de Londres… y dos policías casi les ponen una multa. ¿Vos te la hubieras creído? 🍝\n\n🎵 Música: «Sneaky Snitch», Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+      "source": "J. Hunt, «Swiss spaghetti hoax still the pick of the crop», SWI swissinfo.ch (1/4/2017), con testimonio de Albert Kunz, coautor de la broma; Museum of Hoaxes, «The Swiss Spaghetti Harvest»",
+      "generation_status": "ready",
+      "generated_from": "47 - La cosecha de espaguetis (1555).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": null
