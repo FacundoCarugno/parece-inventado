@@ -1091,6 +1091,26 @@
       "errors": [],
       "tiktok_programado": true,
       "tiktok_fecha": "2026-12-26"
+    },
+    {
+      "day": 46,
+      "date": "2026-12-25",
+      "title": "El funeral de las pizzas",
+      "video": "videos/historia-46.mp4",
+      "caption": "En Michigan le hicieron un funeral a casi 30.000 pizzas… y fue hasta el gobernador 🍕⚰️\n\n#fyp #aprendeentiktok #curiosidadesanimadas",
+      "first_comment": "Dato extra: ese mismo día, el dueño cocinó pizzas para los que fueron al funeral, y el gobernador se comió una porción. ¿Vos te animabas a probarla? 🍕\n\n🎵 Música: «Mischief Maker», Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+      "source": "E. Boehm, «Remembering the Great Pizza Funeral of 1973», Reason (9/2/2023); «The Day That Michigan Held a Funeral For 30,000 Pizzas», Atlas Obscura",
+      "generation_status": "ready",
+      "generated_from": "46 - El funeral de las pizzas (7517).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": null
