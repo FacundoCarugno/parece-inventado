@@ -369,3 +369,10 @@
 [2026-12-25 22:59:15 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
 [2026-12-26 01:49:12 AR] Faltan 17:10:47.114848 para las 19:00: demasiado temprano.
 [2026-12-26 01:49:12 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
+[2026-12-26 19:02:38 AR] Historia 45 «La cabra que termina en llamas» (planeada 2026-12-24, intento 1).
+[2026-12-26 19:02:38 AR]   video OK: h264 1080x1920 22.8s 17.3 MB
+[2026-12-26 19:02:38 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-45.mp4
+[2026-12-26 19:02:40 AR]   contenedor creado: 18135067858884770
+[2026-12-26 19:03:20 AR] Historia 45 publicada (media_publish): media 18124719806016368
+[2026-12-26 19:03:21 AR]   comentario publicado (17933973375185195). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-26 19:03:21 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
