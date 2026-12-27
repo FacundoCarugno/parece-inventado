@@ -1113,7 +1113,9 @@
       "pin_status": "not_supported_by_api",
       "attempts": 1,
       "errors": [],
-      "aviso_enviado": true
+      "aviso_enviado": true,
+      "tiktok_programado": true,
+      "tiktok_fecha": "2026-12-28"
     },
     {
       "day": 47,
