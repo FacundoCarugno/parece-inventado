@@ -1153,6 +1153,26 @@
       "pin_status": "not_supported_by_api",
       "attempts": 0,
       "errors": []
+    },
+    {
+      "day": 49,
+      "date": "2026-12-28",
+      "title": "El hombre de la botella",
+      "video": "videos/historia-49.mp4",
+      "caption": "Londres llenó un teatro para ver a un hombre meterse en una botella… y todo terminó en una fogata 🍾🔥\n\n#fyp #aprendeentiktok #curiosidadesanimadas",
+      "first_comment": "Dato extra: el mismo aviso prometía que el artista iba a imitar todos los instrumentos musicales… con un simple bastón. ¿Vos habrías pagado la entrada? 🍾\n\n🎵 Música: «Mischief Maker», Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+      "source": "H. Dukes, «A Modest Apology for the Man in the Bottle (1749)», The Public Domain Review; D. Piepenbring, «The Great Bottle Conjurer Hoax», The Paris Review (13/3/2015), con el texto del aviso original",
+      "generation_status": "ready",
+      "generated_from": "49 - El hombre de la botella (5041).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": null
