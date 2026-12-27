@@ -376,3 +376,5 @@
 [2026-12-26 19:03:20 AR] Historia 45 publicada (media_publish): media 18124719806016368
 [2026-12-26 19:03:21 AR]   comentario publicado (17933973375185195). Fijarlo: a mano desde la app (la API no lo permite).
 [2026-12-26 19:03:21 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
+[2026-12-26 21:31:15 AR] Hoy ya se publicó un Reel: no publico otro.
+[2026-12-26 21:31:15 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
