@@ -395,3 +395,10 @@
 [2026-12-27 22:54:10 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
 [2026-12-28 01:59:31 AR] Faltan 17:00:28.070953 para las 19:00: demasiado temprano.
 [2026-12-28 01:59:32 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
+[2026-12-28 19:03:02 AR] Historia 47 «La cosecha de espaguetis» (planeada 2026-12-26, intento 1).
+[2026-12-28 19:03:03 AR]   video OK: h264 1080x1920 19.6s 16.2 MB
+[2026-12-28 19:03:03 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-47.mp4
+[2026-12-28 19:03:06 AR]   contenedor creado: 18135271168884770
+[2026-12-28 19:03:45 AR] Historia 47 publicada (media_publish): media 18193001317420793
+[2026-12-28 19:03:46 AR]   comentario publicado (18056749550816279). Fijarlo: a mano desde la app (la API no lo permite).
+[2026-12-28 19:03:46 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
