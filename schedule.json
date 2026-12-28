@@ -1182,6 +1182,26 @@
       "errors": [],
       "tiktok_programado": true,
       "tiktok_fecha": "2026-12-30"
+    },
+    {
+      "day": 50,
+      "date": "2026-12-29",
+      "title": "La guerra de los sombreros de paja",
+      "video": "videos/historia-50.mp4",
+      "caption": "En Nueva York te atacaban por usar el sombrero equivocado… y el calendario tenía la culpa 👒🥊\n\n#fyp #aprendeentiktok #curiosidadesanimadas",
+      "first_comment": "Dato extra: a siete de los chicos, de 15 años o menos, los llevaron a la comisaría… y la policía mandó a llamar a sus padres. ¿Qué regla de moda absurda te negás a cumplir? 👒\n\n🎵 Música: «Sneaky Snitch», Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+      "source": "J. Nilsson, «The Straw Hat Riots Come to a Head», The Saturday Evening Post (16/9/2024), que cita el New York Tribune del 16/9/1922; «City Has Wild Night of Straw Hat Riots», The New York Times (16/9/1922)",
+      "generation_status": "ready",
+      "generated_from": "50 - La guerra de los sombreros de paja (7356).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": null
