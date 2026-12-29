@@ -1205,6 +1205,26 @@
       "errors": [],
       "tiktok_programado": true,
       "tiktok_fecha": "2026-12-31"
+    },
+    {
+      "day": 51,
+      "date": "2026-12-30",
+      "title": "La palabra fantasma",
+      "video": "videos/historia-51.mp4",
+      "caption": "Un diccionario famoso publicó una palabra que no existía… y tardaron años en sacarla 📖👻\n\n#fyp #aprendeentiktok #curiosidadesanimadas",
+      "first_comment": "Dato extra: ese diccionario pesaba unos 7 kilos y trabajaron en él 250 editores y consultores… y «dord» se les pasó a todos. ¿Qué palabra inventada meterías vos en el diccionario? 👻\n\n🎵 Música: «Marty Gots a Plan», Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+      "source": "«'Dord': How a Non-Word Made it into the Dictionary», Merriam-Webster (la propia editorial del diccionario); K. Eschner, «As “Dord” Shows, Being in the Dictionary Doesn't Always Mean Something's a Word», Smithsonian Magazine (28/2/2017)",
+      "generation_status": "ready",
+      "generated_from": "51 - La palabra fantasma (6171).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": null
