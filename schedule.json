@@ -1228,6 +1228,26 @@
       "errors": [],
       "tiktok_programado": true,
       "tiktok_fecha": "2027-01-01"
+    },
+    {
+      "day": 52,
+      "date": "2026-12-31",
+      "title": "La carrera de los bebés",
+      "video": "videos/historia-52.mp4",
+      "caption": "Un abogado le dejó su fortuna a la mujer que tuviera más bebés en diez años… y hubo empate 👶🏆\n\n#fyp #aprendeentiktok #curiosidadesanimadas",
+      "first_comment": "Dato extra: el mismo testamento les dejaba una casa de vacaciones en Jamaica a tres hombres que se detestaban… con la condición de compartirla. ¿Qué cláusula absurda pondrías en tu testamento? 👶\n\n🎵 Música: «Marty Gots a Plan», Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+      "source": "M. M. Orkin, «Charles Vance Millar», The Canadian Encyclopedia; Corte Suprema de Canadá, Re Millar Estate, [1938] SCR 1 (fallo de diciembre de 1937), reseñado por Courthouse Libraries BC; «The Great Stork Derby», Oxford County Archives; K. Dwyer, «What Was the Great Stork Derby?», TheCollector (20/8/2026)",
+      "generation_status": "ready",
+      "generated_from": "52 - La carrera de los bebés (1246).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": null
