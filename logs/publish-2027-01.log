@@ -1,2 +1,9 @@
 [2027-01-01 02:38:49 AR] Faltan 16:21:10.605400 para las 19:00: demasiado temprano.
 [2027-01-01 02:38:49 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
+[2027-01-01 19:01:48 AR] Historia 51 «La palabra fantasma» (planeada 2026-12-30, intento 1).
+[2027-01-01 19:01:48 AR]   video OK: h264 1080x1920 22.0s 17.3 MB
+[2027-01-01 19:01:49 AR]   URL pública OK: https://facundocarugno.github.io/parece-inventado/videos/historia-51.mp4
+[2027-01-01 19:01:50 AR]   contenedor creado: 18135739087884770
+[2027-01-01 19:02:49 AR] Historia 51 publicada (media_publish): media 18213653503335340
+[2027-01-01 19:02:51 AR]   comentario publicado (18000019434114665). Fijarlo: a mano desde la app (la API no lo permite).
+[2027-01-01 19:02:51 AR] TikTok: los borradores automáticos están apagados (tiktok_desde vacío en schedule.json): no hago nada.
