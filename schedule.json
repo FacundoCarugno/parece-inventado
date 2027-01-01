@@ -1274,6 +1274,26 @@
       "errors": [],
       "tiktok_programado": true,
       "tiktok_fecha": "2027-01-03"
+    },
+    {
+      "day": 54,
+      "date": "2027-01-02",
+      "title": "El babuino ferroviario",
+      "video": "videos/historia-54.mp4",
+      "caption": "Un babuino manejaba las señales del tren… y los pasajeros no lo podían creer 🐒🚂\n\n#fyp #aprendeentiktok #curiosidadesanimadas",
+      "first_comment": "Dato extra: al terminar el día, Jack también empujaba el carrito de su dueño por las vías hasta la casa. ¿Vos te subirías a un tren con un babuino en las señales? 🐒\n\n🎵 Música: «Mischief Maker», Kevin MacLeod (incompetech.com), CC BY 4.0 creativecommons.org/licenses/by/4.0",
+      "source": "F. W. FitzSimons (director del Museo de Port Elizabeth), «The Natural History of South Africa: Mammals», vol. I (Longmans, Green and Co., 1919), pp. 60-66, que cita el relato de G. B. Howe (1890) y los testimonios escritos de 25 vecinos",
+      "generation_status": "ready",
+      "generated_from": "54 - El babuino ferroviario (8183).mp4",
+      "publish_status": "pending",
+      "container_id": null,
+      "media_id": null,
+      "published_at": null,
+      "comment_status": "pending",
+      "comment_id": null,
+      "pin_status": "not_supported_by_api",
+      "attempts": 0,
+      "errors": []
     }
   ],
   "tiktok_desde": null
